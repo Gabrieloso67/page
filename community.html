@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join local football supporters clubs, participate in tournament viewing parties, and connect with other fans.">
+    <title>Join the Community | The Pitch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <span class="logo">The WORLD cup.</span>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="worldcup.html">World Cup Hub</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="training.html">Training Guide</a></li>
+                    <li><a href="gear.html">Gear Reviews</a></li>
+                    <li><a href="community.html" class="active">Community</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="single-column-container">
+        <h2>Join The Pitch Supporters Club</h2>
+        <p>Football isn't meant to be experienced alone. Sign up for our local fan club registry to get notified about weekend pick-up matches and 2026 World Cup local venue watch parties!</p>
+
+        <section class="form-section">
+            <form action="#" method="POST" class="accessible-form">
+                <div class="form-group">
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="emailaddress">Email Address:</label>
+                    <input type="email" id="emailaddress" name="emailaddress" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="favorite-team">Primary Supported Nation:</label>
+                    <input type="text" id="favorite-team" name="favorite-team" placeholder="e.g., USA, Colombia, France">
+                </div>
+
+                <div class="form-group">
+                    <label for="updates">Membership Level:</label>
+                    <select id="updates" name="updates">
+                        <option value="all">Send Match Updates & Drills</option>
+                        <option value="events">Only Tournament Watch Parties</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="cta-btn" style="border: none; width: 100%; cursor: pointer; margin-top: 1rem;">Lock In Your Spot</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Football Passion Project. Designed for Web Development Final Portfolio.</p>
+    </footer>
+
+</body>
+</html>
